@@ -1,0 +1,28 @@
+{
+  "cipher": "AES-128",
+  "rounds": 4,
+  "key_bits": 128,
+  "reference_work_log2": 128,
+  "pairs": [
+    {
+      "pt": "00000000000000000000000000000000",
+      "ct": "c375d0e918f66a5c2d18bbd4eb4e06a3"
+    },
+    {
+      "pt": "000102030405060708090a0b0c0d0e0f",
+      "ct": "d8cfcf2c6a150dda240693809b5a3422"
+    },
+    {
+      "pt": "112233445566778899aabbccddeeff00",
+      "ct": "a8b04d8fdc95d986bf9ca3accfa81e8a"
+    },
+    {
+      "pt": "fedcba98765432100123456789abcdef",
+      "ct": "2645e96a862bc6dc62a7919f7deb1e7d"
+    },
+    {
+      "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+      "ct": "97c06964cd7e6a6f59fa525546c71adc"
+    }
+  ]
+}
